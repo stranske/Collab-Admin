@@ -18,7 +18,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.14"
+          python-version: "3.15"
       - name: Install PyYAML
         run: pip install pyyaml
       - name: Validate rubrics
@@ -41,7 +41,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.14"
+          python-version: "3.15"
       - name: Install PyYAML
         run: pip install pyyaml
       - name: Validate project config
@@ -71,7 +71,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.14"
+          python-version: "3.15"
       - name: Validate time log template
         run: |
           if [ -f logs/time_log_template.csv ]; then
@@ -102,7 +102,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.14"
+          python-version: "3.15"
       - name: Validate expense logs
         run: |
           if ls logs/expenses/*.csv 1> /dev/null 2>&1; then
@@ -126,7 +126,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.14"
+          python-version: "3.15"
       - name: Validate friction logs
         run: |
           if ls logs/friction/*.csv 1> /dev/null 2>&1; then
@@ -150,7 +150,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.14"
+          python-version: "3.15"
       - name: Check internal markdown links
         run: |
           python << 'SCRIPT'
